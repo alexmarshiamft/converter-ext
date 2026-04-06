@@ -1,7 +1,12 @@
 /**
- * popup.js – LLM File Converter
+ * popup.js – The Key
  *
- * Converts files to LLM-friendly Markdown / plain-text using:
+ * LLM performance is strongly shaped by the quality of its input.
+ * Throwing a raw PDF at an AI wastes context and degrades output.
+ * The Key converts your files to clean Markdown / plain-text so you
+ * can paste structured data directly into any LLM.
+ *
+ * Conversions powered by:
  *   • PDF.js  (pdfjs-dist)  – PDF  → Markdown
  *   • Mammoth              – DOCX → Markdown
  *   • JSZip + XML parser   – XLSX → CSV / Markdown table

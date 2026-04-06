@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "LLM File Converter",
+  "name": "The Key",
   "version": "1.0.0",
-  "description": "Convert files (PDF, DOCX, XLSX, HTML, etc.) to LLM-friendly text or Markdown for AI ingestion.",
+  "description": "LLM quality starts with clean input. Convert PDFs and documents to Markdown, then paste directly into your AI — no more garbled PDF uploads.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
@@ -15,7 +15,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "LLM File Converter"
+    "default_title": "The Key"
   },
   "background": {
     "service_worker": "background.js"

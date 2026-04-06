@@ -47,6 +47,21 @@ body {
   color: #6c757d;
 }
 
+/* ===== Tagline ===== */
+.tagline {
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12px;
+  color: #78350f;
+  line-height: 1.5;
+}
+
+.tagline strong {
+  color: #92400e;
+}
+
 /* ===== Drop Zone ===== */
 .drop-zone {
   border: 2px dashed #adb5bd;

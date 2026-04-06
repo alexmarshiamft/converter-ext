@@ -3,18 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LLM File Converter</title>
+  <title>The Key</title>
   <link rel="stylesheet" href="popup.css" />
 </head>
 <body>
   <div class="container">
     <header class="header">
-      <div class="header-icon">🤖</div>
+      <div class="header-icon">🔑</div>
       <div>
-        <h1 class="title">LLM File Converter</h1>
-        <p class="subtitle">Convert files to AI-friendly formats</p>
+        <h1 class="title">The Key</h1>
+        <p class="subtitle">Better input → better AI</p>
       </div>
     </header>
+
+    <!-- Tagline banner -->
+    <div class="tagline">
+      <p>PDFs cripple LLM performance. Paste <strong>clean Markdown</strong> instead — your AI will thank you.</p>
+    </div>
 
     <!-- Drop zone / file picker -->
     <div id="dropZone" class="drop-zone" role="button" tabindex="0" aria-label="Drop a file here or click to select">
@@ -62,7 +67,8 @@
     </div>
 
     <footer class="footer">
-      <p>Supports: PDF → Markdown · DOCX → Markdown · XLSX → CSV · HTML → Text · CSV/TXT pass-through</p>
+      <p>Drop a file → convert to clean text → paste into your LLM</p>
+      <p>PDF · DOCX · XLSX · PPTX · HTML · CSV · TXT · RTF</p>
     </footer>
   </div>
 
