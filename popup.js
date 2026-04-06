@@ -9,13 +9,6 @@
  *   • Native TextDecoder   – CSV / TXT pass-through
  */
 
-import * as pdfjsLib from './libs/pdf.min.mjs';
-
-// Point PDF.js at its worker (loaded as a web-accessible resource)
-pdfjsLib.GlobalWorkerOptions.workerSrc = chrome.runtime.getURL(
-  'libs/pdf.worker.min.mjs'
-);
-
 // ─── File-type helpers ───────────────────────────────────────────────────────
 
 const FILE_TYPES = {
@@ -46,8 +39,13 @@ function formatBytes(bytes) {
 
 /**
  * PDF → Markdown  (page headings + extracted text)
+ * PDF.js is loaded lazily on first use to avoid breaking the popup on startup.
  */
 async function convertPDF(file) {
+  const pdfjsLib = await import('./libs/pdf.min.mjs');
+  pdfjsLib.GlobalWorkerOptions.workerSrc = chrome.runtime.getURL(
+    'libs/pdf.worker.min.mjs'
+  );
   const arrayBuffer = await file.arrayBuffer();
   const loadingTask = pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) });
   const pdf = await loadingTask.promise;
