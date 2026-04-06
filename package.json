@@ -4,7 +4,8 @@
   "description": "Chrome extension to convert files for LLM ingestion",
   "private": true,
   "scripts": {
-    "setup": "node scripts/setup.js"
+    "setup": "node scripts/setup.js",
+    "package": "node scripts/package.js"
   },
   "dependencies": {
     "jszip": "3.10.1",

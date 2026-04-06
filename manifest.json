@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
   "name": "The Key",
+  "short_name": "The Key",
   "version": "1.0.0",
-  "description": "LLM quality starts with clean input. Convert PDFs and documents to Markdown, then paste directly into your AI — no more garbled PDF uploads.",
+  "description": "LLM quality starts with clean input. Convert PDFs to Markdown, then paste directly into any AI — no more garbled PDF uploads.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
