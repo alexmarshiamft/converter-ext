@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Key</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-icon">🔑</div>
+      <div>
+        <h1 class="title">The Key</h1>
+        <p class="subtitle">Better input → better AI</p>
+      </div>
+    </header>
+
+    <!-- Tagline banner -->
+    <div class="tagline">
+      <p>PDFs cripple LLM performance. Paste <strong>clean Markdown</strong> instead — your AI will thank you.</p>
+    </div>
+
+    <!-- Drop zone / file picker -->
+    <div id="dropZone" class="drop-zone" role="button" tabindex="0" aria-label="Drop a file here or click to select">
+      <div class="drop-zone-icon">📄</div>
+      <p class="drop-zone-text">Drop a file here or <span class="link">browse</span></p>
+      <p class="drop-zone-hint">PDF · DOCX · XLSX · HTML · CSV · TXT · RTF</p>
+      <input type="file" id="fileInput" class="hidden"
+             accept=".pdf,.docx,.doc,.xlsx,.xls,.csv,.html,.htm,.txt,.rtf,.pptx" />
+    </div>
+
+    <!-- Selected file info -->
+    <div id="fileInfo" class="file-info hidden">
+      <div class="file-info-row">
+        <span id="fileIcon" class="file-badge"></span>
+        <span id="fileName" class="file-name"></span>
+        <button id="clearFile" class="btn-icon" title="Remove file" aria-label="Remove file">✕</button>
+      </div>
+      <div class="file-meta">
+        <span id="fileSize"></span>
+        <span class="arrow">→</span>
+        <span id="outputFormat" class="output-badge"></span>
+      </div>
+    </div>
+
+    <!-- Convert button -->
+    <button id="convertBtn" class="btn-primary hidden" aria-label="Convert file">
+      <span id="convertBtnText">Convert</span>
+      <span id="convertSpinner" class="spinner hidden"></span>
+    </button>
+
+    <!-- Error message -->
+    <div id="errorMsg" class="error hidden" role="alert"></div>
+
+    <!-- Output section -->
+    <div id="outputSection" class="output-section hidden">
+      <div class="output-header">
+        <span class="output-label">Converted output</span>
+        <div class="output-actions">
+          <button id="copyBtn" class="btn-secondary" title="Copy to clipboard">📋 Copy</button>
+          <button id="downloadBtn" class="btn-secondary" title="Download file">⬇ Download</button>
+        </div>
+      </div>
+      <textarea id="outputText" class="output-area" readonly aria-label="Converted text output" spellcheck="false"></textarea>
+      <p id="charCount" class="char-count"></p>
+    </div>
+
+    <footer class="footer">
+      <p>Drop a file → convert to clean text → paste into your LLM</p>
+      <p>PDF · DOCX · XLSX · PPTX · HTML · CSV · TXT · RTF</p>
+    </footer>
+  </div>
+
+  <script src="libs/jszip.min.js"></script>
+  <script src="libs/mammoth.browser.min.js"></script>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
